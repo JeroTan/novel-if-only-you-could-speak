@@ -58,6 +58,7 @@ This document defines the creative non-negotiables for the entire novel. Every c
 - **Fubuki Motors** is fictional but modeled on real Philippine automotive assembly culture (Toyota Production System analogs, 15-minute cycle times, line hierarchy, OT, long commutes).
 - **Locations**: Pasay (family home area), Laguna (factory), LRT/commute corridors, public parks, evacuation centers, hotels.
 - **Class dynamics**: The gap between Maky's family and Alexis's family is handled with honesty, not fantasy. Juanito's gift of a house is significant precisely because it is so foreign to Maky's world.
+- **Ernesto's carpentry**: Ernesto does occasional freelance carpentry for neighbors and acquaintances — a side income on top of whatever else he does. His tools are a point of quiet pride. This detail must be planted early and naturally, not spotlighted. Its payoff in the fire (Ch 26) only works if the reader forgot it was even there.
 
 ---
 

@@ -69,8 +69,10 @@ Maky Aguilar, a 23-year-old car assembly line worker in the Philippines, discove
 
 **Maky's Father (Name: Ernesto Aguilar)** [Core Requirement]
 - Authoritarian, financially stressed. Opposed to the dog.
-- The fire nearly kills him. Ropi saves his life by breaking through a wooden partition wall and forcing an opening.
-- His transformation is wordless — the dog earned his respect in that fire.
+- Occupation: occasional freelance carpenter. He fixes things for neighbors, acquaintances, whoever calls — a shelf here, a broken door frame there. It is not steady work, but it is his work, and he is proud of it. His tools (chisels, hand saws, a power drill) are kept in a corner of the back room, always maintained even when money is tight.
+- Ropi, over the years of living in the same house, has quietly watched Ernesto work. Ernesto never addressed the dog during these sessions. Ropi simply observed, the way dogs do — patient, attentive, taking in what no one thought he was taking in. [Core Requirement — this is the key that makes the fire escape believable]
+- The fire nearly kills him. Ropi saves his life not by accident but by *memory* — he breaks through the interior partition wall specifically to reach Ernesto's tools in the back room corner, because he had watched those tools be used for years and understood, on some animal level, that they could open things.
+- His transformation is wordless. The dog earned his respect in that fire.
 
 **Maky's Sister (Name: Clara Aguilar)** [Core Requirement]
 - Age at story start: 20. Medical Technology student (BS MedTech). [Core Requirement — not Medicine; MedTech is more realistic given the family's finances]
